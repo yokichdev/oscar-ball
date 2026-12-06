@@ -1,1 +1,625 @@
-я теперь с компа, залей на github pages
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Oscar Ball | Школа №429</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+body {
+
+  font-family: Georgia, serif;
+
+  background: #090807;
+
+  color: #f8e6bd;
+
+  text-align: center;
+
+}
+
+header {
+
+  padding: 45px 20px 30px;
+
+  background: linear-gradient(#24180d, #090807);
+
+  border-bottom: 1px solid #a77a31;
+
+}
+
+.school {
+
+  letter-spacing: 6px;
+
+  color: #d7ad60;
+
+  font-size: 15px;
+
+}
+
+h1 {
+
+  font-size: clamp(48px, 12vw, 85px);
+
+  color: #e8bd70;
+
+  margin: 20px 0 5px;
+
+  text-shadow: 0 0 25px #9d6c24;
+
+}
+
+.subtitle {
+
+  font-size: 23px;
+
+  font-style: italic;
+
+  color: #f5dfb1;
+
+}
+
+.date {
+
+  margin-top: 25px;
+
+  color: #d5aa5e;
+
+  letter-spacing: 2px;
+
+}
+
+main {
+
+  max-width: 800px;
+
+  margin: auto;
+
+  padding: 30px 20px 60px;
+
+}
+
+.intro {
+
+  line-height: 1.8;
+
+  color: #e8d8bc;
+
+  margin-bottom: 35px;
+
+  font-size: 17px;
+
+}
+
+h2 {
+
+  color: #e8bd70;
+
+  margin-bottom: 20px;
+
+  font-size: 27px;
+
+}
+
+.buttons {
+
+  display: grid;
+
+  gap: 16px;
+
+  margin-bottom: 35px;
+
+}
+
+button {
+
+  background: linear-gradient(110deg, #342211, #755020);
+
+  border: 1px solid #d5a44f;
+
+  border-radius: 12px;
+
+  color: #ffe8bc;
+
+  padding: 20px;
+
+  font-family: Georgia, serif;
+
+  font-size: 19px;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+}
+
+button:hover {
+
+  background: #a57735;
+
+  color: white;
+
+  transform: translateY(-3px);
+
+}
+
+section {
+
+  display: none;
+
+  text-align: left;
+
+  background: #17120d;
+
+  border: 1px solid #98703a;
+
+  border-radius: 14px;
+
+  padding: 25px;
+
+  margin-top: 20px;
+
+  line-height: 1.8;
+
+  animation: appear .3s ease;
+
+}
+
+section.active {
+
+  display: block;
+
+}
+
+section h2 {
+
+  text-align: center;
+
+}
+
+section h3 {
+
+  color: #e6b968;
+
+  margin: 20px 0 8px;
+
+}
+
+section p,
+
+section li {
+
+  color: #e9dcc8;
+
+}
+
+ul {
+
+  padding-left: 22px;
+
+}
+
+.gold {
+
+  color: #e9bb69 !important;
+
+  margin-top: 18px;
+
+}
+
+.back {
+
+  display: block;
+
+  width: 100%;
+
+  margin-top: 25px;
+
+  font-size: 16px;
+
+}
+
+footer {
+
+  padding: 25px;
+
+  border-top: 1px solid #6c4a24;
+
+  color: #bba27b;
+
+  font-size: 14px;
+
+}
+
+@keyframes appear {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(10px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="school">ШКОЛА №429</div>
+
+  <h1>OSCAR</h1>
+
+  <div class="subtitle">Бал в стиле Оскара</div>
+
+  <div class="date">25 ДЕКАБРЯ • 2026</div>
+
+</header>
+
+<main>
+
+<div id="home">
+
+  <h2>Добро пожаловать на бал!</h2>
+
+  <p class="intro">
+
+    Вас ждёт особенный вечер, наполненный элегантностью,
+
+    музыкой и атмосферой настоящей голливудской церемонии.
+
+    Почувствуйте себя звёздами красной дорожки!
+
+    <br><br>
+
+    Чтобы вечер прошёл красиво и незабываемо,
+
+    ознакомьтесь с правилами нашего бала.
+
+  </p>
+
+  <div class="buttons">
+
+    <button onclick="showPage('dress')">
+
+      ✦ Дресс-код
+
+    </button>
+
+    <button onclick="showPage('behavior')">
+
+      ✦ Поведение на балу
+
+    </button>
+
+    <button onclick="showPage('info')">
+
+      ✦ Больше информации
+
+    </button>
+
+  </div>
+
+</div>
+
+<!-- ДРЕСС-КОД -->
+
+<section id="dress">
+
+  <h2>✦ ДРЕСС-КОД ✦</h2>
+
+  <p>
+
+    Наш бал — это школьная версия церемонии "Оскар".
+
+    Главное — праздничный, аккуратный и элегантный образ.
+
+    Необязательно покупать дорогую одежду:
+
+    важнее опрятность и чувство стиля.
+
+  </p>
+
+  <h3>Для дам:</h3>
+
+  <ul>
+
+    <li>Вечерние или коктейльные платья.</li>
+
+    <li>Элегантные юбки и блузки.</li>
+
+    <li>Нарядные комбинезоны или брючные костюмы.</li>
+
+    <li>Аккуратные аксессуары и праздничная обувь.</li>
+
+  </ul>
+
+  <h3>Для кавалеров:</h3>
+
+  <ul>
+
+    <li>Классические брюки и рубашка.</li>
+
+    <li>Пиджак или костюм.</li>
+
+    <li>Галстук или бабочка — по желанию.</li>
+
+    <li>Чистая и аккуратная обувь.</li>
+
+  </ul>
+
+  <h3>Цветовая палитра:</h3>
+
+  <p>
+
+    Чёрный, белый, золотой, бордовый, тёмно-синий.
+
+    Приветствуются блеск, классика и голливудский шик!
+
+  </p>
+
+<p class="gold">
+
+    Помните: мы идём на школьный бал, а не на соревнование
+
+    по стоимости нарядов. Главное — праздничное настроение!
+
+  </p>
+
+  <button class="back" onclick="showPage('home')">
+
+    ← На главную
+
+  </button>
+
+</section>
+
+<!-- ПОВЕДЕНИЕ -->
+
+<section id="behavior">
+
+  <h2>✦ ПОВЕДЕНИЕ НА БАЛУ ✦</h2>
+
+  <h3>Правила для дам:</h3>
+
+  <ul>
+
+    <li>Будьте вежливы, доброжелательны и приветливы.</li>
+
+    <li>Принимайте приглашения на танец с уважением, но помните, что вы вправе отказаться.</li>
+
+    <li>Благодарите кавалеров за внимание и танец.</li>
+
+    <li>Поддерживайте атмосферу праздника и уважайте окружающих.</li>
+
+  </ul>
+
+  <h3>Правила для кавалеров:</h3>
+
+  <ul>
+
+    <li>Будьте галантны, внимательны и вежливы.</li>
+
+    <li>Предлагайте дамам танец, не настаивая на согласии.</li>
+
+    <li>Уважайте личные границы и решения других людей.</li>
+
+    <li>Сопровождайте даму на танец и благодарите после него.</li>
+
+  </ul>
+
+  <h3>Общие правила для всех:</h3>
+
+  <ul>
+
+    <li>Соблюдайте школьные правила и уважайте организаторов.</li>
+
+    <li>Не перебивайте выступающих и не мешайте другим гостям.</li>
+
+    <li>Бережно относитесь к помещению и имуществу школы.</li>
+
+    <li>Поддерживайте друг друга и наслаждайтесь вечером!</li>
+
+  </ul>
+
+  <p class="gold">
+
+    Настоящий джентльмен и настоящая леди —
+
+    прежде всего люди, которые уважают окружающих.
+
+  </p>
+
+  <button class="back" onclick="showPage('home')">
+
+    ← На главную
+
+  </button>
+
+</section>
+
+<!-- БОЛЬШЕ ИНФОРМАЦИИ -->
+
+<section id="info">
+
+  <h2>✦ БОЛЬШЕ ИНФОРМАЦИИ ✦</h2>
+
+  <h3>📅 Когда проходит бал?</h3>
+
+  <p>25 декабря 2026 года.</p>
+
+  <h3>📍 Где проходит бал?</h3>
+
+  <p>Школа №429, холл второго этажа.</p>
+
+  <h3>🎭 Что нас ждёт?</h3>
+
+  <ul>
+
+    <li>Атмосфера настоящей церемонии "Оскар".</li>
+
+    <li>Праздничная музыка и танцы.</li>
+
+    <li>Красивые образы и фотографии.</li>
+
+    <li>Незабываемая атмосфера школьного бала.</li>
+
+  </ul>
+
+  <h3>⭐ Репетиции к балу</h3>
+
+  <p>
+
+    Подготовка к нашему вечеру будет проходить
+
+    три раза в неделю:
+
+  </p>
+
+  <ul>
+
+    <li><strong>Вторник</strong></li>
+
+    <li><strong>Среда</strong></li>
+
+    <li><strong>Четверг</strong></li>
+
+  </ul>
+
+  <p>
+
+    <strong>Время:</strong> 15:30, после седьмого урока.
+
+    <br>
+
+    <strong>Место:</strong> холл второго этажа.
+
+  </p>
+
+  <p class="gold">
+
+    Участие в репетициях очень важно!
+
+    Именно там мы подготовим танцы, отработаем движения
+
+    и сделаем наш бал по-настоящему незабываемым.
+
+  </p>
+
+  <h3>❗ Несколько важных моментов:</h3>
+
+  <ul>
+
+    <li>Приходите заранее, чтобы успеть подготовиться.</li>
+
+    <li>Соблюдайте дресс-код и правила поведения.</li>
+
+    <li>Следите за объявлениями организаторов о программе и времени начала.</li>
+
+  </ul>
+
+  <p class="gold">
+
+    Один вечер. Множество звёзд.
+
+    Одна красная дорожка.
+
+    <br>
+
+    Увидимся на балу!
+
+  </p>
+
+  <button class="back" onclick="showPage('home')">
+
+    ← На главную
+
+  </button>
+
+</section>
+
+</main>
+
+<footer>
+
+  SCHOOL №429 • OSCAR BALL 2026
+
+  <br><br>
+
+  Один вечер. Множество звёзд. Одна красная дорожка.
+
+</footer>
+
+<script>
+
+function showPage(id) {
+
+  const home = document.getElementById('home');
+
+  home.style.display = id === 'home' ? 'block' : 'none';
+
+  document.querySelectorAll('section').forEach(section => {
+
+    section.classList.remove('active');
+
+  });
+
+  if (id !== 'home') {
+
+    const page = document.getElementById(id);
+
+    if (page) {
+
+      page.classList.add('active');
+
+    }
+
+  }
+
+  window.scrollTo({
+
+    top: 0,
+
+    behavior: 'smooth'
+
+  });
+
+}
+
+</script>
+
+</body>
+
+</html>
+
+сделай из этого сайт на github pages
